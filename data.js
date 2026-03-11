@@ -1210,7 +1210,7 @@ var APP_DATA = {
       "infoHotspots": []
     }
   ],
-  "name": "Project Title",
+  "name": "Slade - Color Walkthrough",
   "settings": {
     "mouseViewMode": "drag",
     "autorotateEnabled": false,
